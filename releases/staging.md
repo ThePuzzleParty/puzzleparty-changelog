@@ -6,6 +6,11 @@ What to test in each TestFlight staging build, newest first. Entries are added a
 
 ---
 
+## November 30, 2026 — Xcode 26.6 pin
+
+- Open the app on iOS. The previous build quit on launch, a feature nobody requested; this one should make it all the way to Quip.
+- Everything in the earlier November 30 notes still applies, now that you can reach it.
+
 ## November 30, 2026 — Quip help chat
 
 - Open People: Quip is pinned at the top. Tap it and say hello; the reply comes from an actual person, signed with their name.
