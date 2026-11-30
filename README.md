@@ -6,14 +6,10 @@ Track what's new in PuzzleParty! This changelog is automatically generated from 
 
 ### Latest Staging Release (TestFlight)
 
-**November 30, 2026 — Quip help chat**
+**November 30, 2026 — Xcode 26.6 pin**
 
-- Open People: Quip is pinned at the top. Tap it and say hello; the reply comes from an actual person, signed with their name.
-- Support now has a Chat with us button above the ticket form. It opens the same Quip thread, which you can mute but not block.
-- When everyone in a party finishes a puzzle, tap the scoreboard push. It should open that game's Daily board for that date.
-- Android, app open: long pushes now show every line instead of trailing off mid-gossip.
-- Share your own result; your party should no longer go unread over news you delivered yourself.
-- Assorted housekeeping; if you can see it, it's a bug.
+- Open the app on iOS. The previous build quit on launch, a feature nobody requested; this one should make it all the way to Quip.
+- Everything in the earlier November 30 notes still applies, now that you can reach it.
 
 [All staging releases](releases/staging.md)
 
