@@ -6,6 +6,15 @@ What to test in each TestFlight staging build, newest first. Entries are added a
 
 ---
 
+## November 30, 2026 — Quip help chat
+
+- Open People: Quip is pinned at the top. Tap it and say hello; the reply comes from an actual person, signed with their name.
+- Support now has a Chat with us button above the ticket form. It opens the same Quip thread, which you can mute but not block.
+- When everyone in a party finishes a puzzle, tap the scoreboard push. It should open that game's Daily board for that date.
+- Android, app open: long pushes now show every line instead of trailing off mid-gossip.
+- Share your own result; your party should no longer go unread over news you delivered yourself.
+- Assorted housekeeping; if you can see it, it's a bug.
+
 ## November 19, 2026 — party seasons, Sumbreak
 
 - Open Party History from the new icon on Party Details. Hosts can start, rename, move or remove seasons, and the boards gain a This Season tab.
