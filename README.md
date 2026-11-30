@@ -6,13 +6,13 @@ Track what's new in PuzzleParty! This changelog is automatically generated from 
 
 ### Latest Staging Release (TestFlight)
 
-**November 19, 2026 — party seasons, Sumbreak**
+**November 30, 2026 — Quip help chat**
 
-- Open Party History from the new icon on Party Details. Hosts can start, rename, move or remove seasons, and the boards gain a This Season tab.
-- The Records card tops Party History: seasons, weeks and months won, with Show all once a list passes three.
-- As host, have someone join a few days in; a card should offer to start the scoreboard fresh. Not now should mean not now.
-- Share a LinkedIn Sumbreak result; it should score like Wend's long-lost cousin.
-- Wend, Patches, Zip, Tango and Queens shares should still parse, and no longer mistake puzzle 10 for puzzle 1.
+- Open People: Quip is pinned at the top. Tap it and say hello; the reply comes from an actual person, signed with their name.
+- Support now has a Chat with us button above the ticket form. It opens the same Quip thread, which you can mute but not block.
+- When everyone in a party finishes a puzzle, tap the scoreboard push. It should open that game's Daily board for that date.
+- Android, app open: long pushes now show every line instead of trailing off mid-gossip.
+- Share your own result; your party should no longer go unread over news you delivered yourself.
 - Assorted housekeeping; if you can see it, it's a bug.
 
 [All staging releases](releases/staging.md)
@@ -39,5 +39,5 @@ Features and fixes in development (not yet released)
 
 Released features and fixes
 
-**519 total updates**
+**520 total updates**
 
