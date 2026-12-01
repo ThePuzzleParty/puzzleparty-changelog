@@ -15,13 +15,10 @@ Track what's new in PuzzleParty! This changelog is automatically generated from 
 
 ### Latest Production Release
 
-**November 19, 2026 — party seasons, Sumbreak**
+**November 30, 2026 — 1.1.6 groundwork**
 
-- Party seasons: hosts can start a fresh season, crown a champion and look back through Party History.
-- Records show who has won the most seasons, weeks and months. Bragging rights, now itemized.
-- When someone joins late, hosts can restart the scoreboard so everyone begins even.
-- Sumbreak from LinkedIn joins the lineup.
-- LinkedIn puzzle shares no longer mistake puzzle 10 for puzzle 1.
+- Mostly groundwork this release: a couple of new features are built in and waiting for the go signal. You'll hear about them when they're switched on.
+- Assorted under-the-hood tidying. If you notice any of it, let us know, because you weren't supposed to.
 
 [All production releases](releases/production.md)
 
