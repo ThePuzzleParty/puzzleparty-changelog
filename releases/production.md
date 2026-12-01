@@ -6,6 +6,11 @@ What's new in each production release, newest first. Entries are added automatic
 
 ---
 
+## November 30, 2026 — 1.1.6 groundwork
+
+- Mostly groundwork this release: a couple of new features are built in and waiting for the go signal. You'll hear about them when they're switched on.
+- Assorted under-the-hood tidying. If you notice any of it, let us know, because you weren't supposed to.
+
 ## November 19, 2026 — party seasons, Sumbreak
 
 - Party seasons: hosts can start a fresh season, crown a champion and look back through Party History.
