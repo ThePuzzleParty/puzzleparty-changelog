@@ -6,6 +6,13 @@ What to test in each TestFlight staging build, newest first. Entries are added a
 
 ---
 
+## December 6, 2026 — 1.1.7, Avg Score, round emoji
+
+- Open stats for Krillion, MapTap, Dialed Daily, Scrandle or Bracket City. Avg Score should stand where the always-100% Solve Rate used to, with Best Score beside it (Perfect Games for Dialed Daily).
+- Open a Krillion, MapTap or Dialed Daily result in the feed, the lineup sheet or Everyone today. Each round's emoji should show, MapTap with its scores. Scrandle stays plain on purpose.
+- Notification settings has a new Puzzle Scoreboard row. When the last person in a party finishes a puzzle, the party should get the standings; switch it off and you shouldn't.
+- Assorted housekeeping; if you can see it, it's a bug.
+
 ## November 30, 2026 — Xcode 26.6 pin
 
 - Open the app on iOS. The previous build quit on launch, a feature nobody requested; this one should make it all the way to Quip.
