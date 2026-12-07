@@ -6,6 +6,12 @@ What's new in each production release, newest first. Entries are added automatic
 
 ---
 
+## December 6, 2026 — 1.1.7, Avg Score, round emoji
+
+- Score games (Krillion, MapTap, Dialed Daily, Scrandle, Bracket City) now lead with Avg Score instead of a Solve Rate that was always 100%. Your best gets its own tile.
+- Krillion, MapTap and Dialed Daily results now show each round's emoji in the feed, the lineup and Everyone today. MapTap brings its scores along.
+- New notification: Puzzle Scoreboard. When everyone in your party has finished a puzzle, you get the standings. Not a fan? Switch it off in Notification settings.
+
 ## November 30, 2026 — 1.1.6 groundwork
 
 - Mostly groundwork this release: a couple of new features are built in and waiting for the go signal. You'll hear about them when they're switched on.
