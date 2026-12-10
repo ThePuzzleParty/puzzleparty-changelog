@@ -6,7 +6,7 @@ Features and fixes in development (not yet released)
 
 ## 2026
 
-- [December 2026](2026-12.md) - 4 updates
+- [December 2026](2026-12.md) - 5 updates
 - [November 2026](2026-11.md) - 85 updates
 - [October 2026](2026-10.md) - 43 updates
 - [September 2026](2026-09.md) - 69 updates
