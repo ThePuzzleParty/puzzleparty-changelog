@@ -6,11 +6,13 @@ Track what's new in PuzzleParty! This changelog is automatically generated from 
 
 ### Latest Staging Release (TestFlight)
 
-**December 6, 2026 — 1.1.7, Avg Score, round emoji**
+**December 17, 2026 — Perceptle and Size It Up**
 
-- Open stats for Krillion, MapTap, Dialed Daily, Scrandle or Bracket City. Avg Score should stand where the always-100% Solve Rate used to, with Best Score beside it (Perfect Games for Dialed Daily).
-- Open a Krillion, MapTap or Dialed Daily result in the feed, the lineup sheet or Everyone today. Each round's emoji should show, MapTap with its scores. Scrandle stays plain on purpose.
-- Notification settings has a new Puzzle Scoreboard row. When the last person in a party finishes a puzzle, the party should get the standings; switch it off and you shouldn't.
+- Add Perceptle and Size It Up to a party, then paste a result from each. Perceptle should read like "B · 78", Size It Up like "248/500" with its five bars.
+- Perceptle's Friday puzzles add a joker card to the share; they should score like any other day.
+- Size It Up Practice and archive replays are turned away; only the daily counts.
+- Manual entry asks for Perceptle's average and Size It Up's total. DNF still means DNF.
+- Krillion, MapTap and Bracket City stats: histogram bars now run low to high, not wherever the database felt like putting them.
 - Assorted housekeeping; if you can see it, it's a bug.
 
 [All staging releases](releases/staging.md)
