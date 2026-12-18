@@ -6,6 +6,12 @@ What to test in each TestFlight staging build, newest first. Entries are added a
 
 ---
 
+## December 18, 2026 — perceptle.io shares
+
+- Copy a result from perceptle.io instead of perceptle.com and paste it in the app; it should score like any other Perceptle day, Friday joker included.
+- Use perceptle.io's "Share 1v1 Card" into PuzzleParty; same result, longer sentence.
+- Practice and Unlimited runs are still turned away; only the numbered daily counts.
+
 ## December 17, 2026 — Perceptle and Size It Up
 
 - Add Perceptle and Size It Up to a party, then paste a result from each. Perceptle should read like "B · 78", Size It Up like "248/500" with its five bars.
