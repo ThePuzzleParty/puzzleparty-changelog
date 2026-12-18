@@ -6,14 +6,11 @@ Track what's new in PuzzleParty! This changelog is automatically generated from 
 
 ### Latest Staging Release (TestFlight)
 
-**December 17, 2026 — Perceptle and Size It Up**
+**December 18, 2026 — perceptle.io shares**
 
-- Add Perceptle and Size It Up to a party, then paste a result from each. Perceptle should read like "B · 78", Size It Up like "248/500" with its five bars.
-- Perceptle's Friday puzzles add a joker card to the share; they should score like any other day.
-- Size It Up Practice and archive replays are turned away; only the daily counts.
-- Manual entry asks for Perceptle's average and Size It Up's total. DNF still means DNF.
-- Krillion, MapTap and Bracket City stats: histogram bars now run low to high, not wherever the database felt like putting them.
-- Assorted housekeeping; if you can see it, it's a bug.
+- Copy a result from perceptle.io instead of perceptle.com and paste it in the app; it should score like any other Perceptle day, Friday joker included.
+- Use perceptle.io's "Share 1v1 Card" into PuzzleParty; same result, longer sentence.
+- Practice and Unlimited runs are still turned away; only the numbered daily counts.
 
 [All staging releases](releases/staging.md)
 
