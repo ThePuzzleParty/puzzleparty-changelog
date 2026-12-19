@@ -6,6 +6,14 @@ What to test in each TestFlight staging build, newest first. Entries are added a
 
 ---
 
+## December 19, 2026 — Weekly recap switch
+
+- Open Settings, then Notifications, and scroll to the bottom. There is a new Email section with a Weekly recap switch, on by default.
+- Flip the switch, leave the screen and come back; it should remember what you told it.
+- Turn off notifications for the app in your phone's settings. The push switches should go gray; Weekly recap should carry on, having never sent a push in its life.
+- The weekly email itself isn't on for testers yet, so a quiet inbox on Monday is not a bug.
+- Assorted housekeeping; if you can see it, it's a bug.
+
 ## December 18, 2026 — perceptle.io shares
 
 - Copy a result from perceptle.io instead of perceptle.com and paste it in the app; it should score like any other Perceptle day, Friday joker included.
