@@ -6,13 +6,11 @@ Track what's new in PuzzleParty! This changelog is automatically generated from 
 
 ### Latest Staging Release (TestFlight)
 
-**December 19, 2026 — Weekly recap switch**
+**December 21, 2026 — Perceptle sections**
 
-- Open Settings, then Notifications, and scroll to the bottom. There is a new Email section with a Weekly recap switch, on by default.
-- Flip the switch, leave the screen and come back; it should remember what you told it.
-- Turn off notifications for the app in your phone's settings. The push switches should go gray; Weekly recap should carry on, having never sent a push in its life.
-- The weekly email itself isn't on for testers yet, so a quiet inbox on Monday is not a bug.
-- Assorted housekeeping; if you can see it, it's a bug.
+- Enter a Perceptle result by hand: it now asks for each section's score, and Submit sulks until all five are in. Check the average it shows against the game's.
+- Open that result's detail; the section emojis should be there instead of a polite blank.
+- Paste a Perceptle share as usual; it should score exactly as before. The new sections arrive January 4, so that part waits until then, like the rest of us.
 
 [All staging releases](releases/staging.md)
 
