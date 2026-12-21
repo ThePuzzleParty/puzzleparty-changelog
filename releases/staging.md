@@ -6,6 +6,12 @@ What to test in each TestFlight staging build, newest first. Entries are added a
 
 ---
 
+## December 21, 2026 — Perceptle sections
+
+- Enter a Perceptle result by hand: it now asks for each section's score, and Submit sulks until all five are in. Check the average it shows against the game's.
+- Open that result's detail; the section emojis should be there instead of a polite blank.
+- Paste a Perceptle share as usual; it should score exactly as before. The new sections arrive January 4, so that part waits until then, like the rest of us.
+
 ## December 19, 2026 — Weekly recap switch
 
 - Open Settings, then Notifications, and scroll to the bottom. There is a new Email section with a Weekly recap switch, on by default.
