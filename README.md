@@ -6,11 +6,11 @@ Track what's new in PuzzleParty! This changelog is automatically generated from 
 
 ### Latest Staging Release (TestFlight)
 
-**December 21, 2026 — Perceptle sections**
+**December 24, 2026 — Size It Up shares, clock changes**
 
-- Enter a Perceptle result by hand: it now asks for each section's score, and Submit sulks until all five are in. Check the average it shows against the game's.
-- Open that result's detail; the section emojis should be there instead of a polite blank.
-- Paste a Perceptle share as usual; it should score exactly as before. The new sections arrive January 4, so that part waits until then, like the rest of us.
+- Share or paste a Size It Up result from December 23 or later. The site moved the puzzle number up a line, which was enough to stump us; it should score normally again. An older one should still work too.
+- On the scoreboard's daily view, pick November 1 in the calendar and tap forward; it should land on November 2 instead of staying put. Then pick March 9 and tap back; you should get March 8, not March 7. This one only shows up where the clocks change, so Arizona may sit it out.
+- Assorted housekeeping; if you can see it, it's a bug.
 
 [All staging releases](releases/staging.md)
 
